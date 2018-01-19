@@ -1,1 +1,1 @@
-Welcome to the projektwebbutveckling wiki!
+Welcome to the Rehab Center by Felix Hörnfeldt wiki!
