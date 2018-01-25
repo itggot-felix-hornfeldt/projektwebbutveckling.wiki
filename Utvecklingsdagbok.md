@@ -1,4 +1,4 @@
-# 2018-01-18
+# **2018-01-18**
 
 ## Vad har jag gjort idag?
 
@@ -12,3 +12,13 @@
 ## Vad ska jag göra nästa gång?
 
 * Jag ska påbörja css och html skrivningen
+
+# **2018-01-25**
+
+Idag har arbetet med Rehab Center gått bra och mycket har gjorts.
+
+* Index filen är 2/3 klar och det som behöver göras med index är att skapa dropdownen och dens inehåll, samt att lägga till sample text i main elementet. 
+* All css för index filen och dens innehåll är stabil och användarvänlig.
+* Många bilder som används på sidan har ändrats med Photoshop.
+* Misc idéerna har ändrats och detta är främst efter skrivning av kod då det var svårt att förbestämma hur många kolumner och rader som verkligen behövdes.
+* Idag fick jag även ursprungs bilder och xd filer som visar hur hemsidan ska se ut i en större detalj. 
