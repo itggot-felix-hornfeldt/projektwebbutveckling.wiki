@@ -22,3 +22,7 @@ Idag har arbetet med Rehab Center gått bra och mycket har gjorts.
 * Många bilder som används på sidan har ändrats med Photoshop.
 * Misc idéerna har ändrats och detta är främst efter skrivning av kod då det var svårt att förbestämma hur många kolumner och rader som verkligen behövdes.
 * Idag fick jag även ursprungs bilder och xd filer som visar hur hemsidan ska se ut i en större detalj. 
+
+* Det jag lärde mig idag var att mycket kan göras utan bilder genom att använda ikoner från fontawesome. T.ex dropdown ikonen är ingen bild utan det är en ikon från fontawesome som är förbestämd och enkel att implementera på sidan.
+
+* Tillsvidare så ska dropdownen och main elementet tillföras med html och css.
