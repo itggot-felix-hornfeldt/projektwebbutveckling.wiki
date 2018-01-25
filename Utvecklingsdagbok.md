@@ -1,21 +1,18 @@
 # **2018-01-18**
 
-## Vad har jag gjort idag?
-
+### Vad har jag gjort idag?
 * Installerat github desktop
 * Gjort en basic layout över index.html
 
-## Vad har jag lärt mig idag/vad var svårt?
-
+### Vad har jag lärt mig idag/vad var svårt?
 * Idag lärde jag mig ingenting då jag har jobbat med github tidigare
 
-## Vad ska jag göra nästa gång?
-
+### Vad ska jag göra nästa gång?
 * Jag ska påbörja css och html skrivningen
 
 # **2018-01-25**
 
-Idag har arbetet med Rehab Center gått bra och mycket har gjorts.
+**Idag har arbetet med Rehab Center gått bra och mycket har gjorts.**
 
 * Index filen är 2/3 klar och det som behöver göras med index är att skapa dropdownen och dens inehåll, samt att lägga till sample text i main elementet. 
 * All css för index filen och dens innehåll är stabil och användarvänlig.
@@ -23,6 +20,8 @@ Idag har arbetet med Rehab Center gått bra och mycket har gjorts.
 * Misc idéerna har ändrats och detta är främst efter skrivning av kod då det var svårt att förbestämma hur många kolumner och rader som verkligen behövdes.
 * Idag fick jag även ursprungs bilder och xd filer som visar hur hemsidan ska se ut i en större detalj. 
 
+### Vad har jag lärt mig idag/vad var svårt?
 * Det jag lärde mig idag var att mycket kan göras utan bilder genom att använda ikoner från fontawesome. T.ex dropdown ikonen är ingen bild utan det är en ikon från fontawesome som är förbestämd och enkel att implementera på sidan.
 
+### Vad ska jag göra nästa gång?
 * Tillsvidare så ska dropdownen och main elementet tillföras med html och css.
