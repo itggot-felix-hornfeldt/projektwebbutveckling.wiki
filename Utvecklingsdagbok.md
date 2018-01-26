@@ -1,14 +1,19 @@
-# **2018-01-18**
+#**2018-01-26**
+**Idag har jag gjort följande:**
 
-### Vad har jag gjort idag?
-* Installerat github desktop
-* Gjort en basic layout över index.html
+* Gjort klart dropdownen
+* Mallen för main elementet i index.html
+* Börjat med extra sidorna och deras attribut och stil
+* Skapat alla filer som är länkade från dropdownen
 
 ### Vad har jag lärt mig idag/vad var svårt?
-* Idag lärde jag mig ingenting då jag har jobbat med github tidigare
+
+* Det jag lärde mig idag är att de universella elementen header, main och footer är en pain in the ass när du använder flera sidor med endast en css fil.
 
 ### Vad ska jag göra nästa gång?
-* Jag ska påbörja css och html skrivningen
+
+* Nästa gång så ska jag fortsätta med book.html och site_pages mall.
+* Jag ska också fortsätta med main elementet på index.html
 
 # **2018-01-25**
 
@@ -26,3 +31,15 @@
 
 ### Vad ska jag göra nästa gång?
 * Tillsvidare så ska dropdownen och main elementet tillföras med html och css.
+
+# **2018-01-18**
+
+### Vad har jag gjort idag?
+* Installerat github desktop
+* Gjort en basic layout över index.html
+
+### Vad har jag lärt mig idag/vad var svårt?
+* Idag lärde jag mig ingenting då jag har jobbat med github tidigare
+
+### Vad ska jag göra nästa gång?
+* Jag ska påbörja css och html skrivningen
