@@ -22,6 +22,7 @@
 
 ### Vad har jag lärt mig idag/vad var svårt?
 * Det jag lärde mig idag var att mycket kan göras utan bilder genom att använda ikoner från fontawesome. T.ex dropdown ikonen är ingen bild utan det är en ikon från fontawesome som är förbestämd och enkel att implementera på sidan.
+* Jag lärde mig att Javascript och Apache inte fungerar tillsammans utan konfigurering.
 
 ### Vad ska jag göra nästa gång?
 * Tillsvidare så ska dropdownen och main elementet tillföras med html och css.
