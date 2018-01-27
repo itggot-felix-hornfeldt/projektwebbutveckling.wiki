@@ -1,3 +1,6 @@
+# **2018-01-27**
+_Dagens arbete har involverat index.html filen. Index är nu 99.99% klar. Det som återstår är att ta bort lorem text från main elementets nyhets boxar och implementera den riktiga texten istället. Jag ska nu fortsätta jobba på de andra sidorna på hemsidan, främst försöka få till dropdownen för de andra sidorna för att den är problematisk._
+
 # **2018-01-26**
 **Idag har jag gjort följande:**
 
