@@ -2,7 +2,7 @@
 _Dagens arbete har involverat index.html filen. Index är nu 99.99% klar. Det som återstår är att ta bort lorem text från main elementets nyhets boxar och implementera den riktiga texten istället. Jag ska nu fortsätta jobba på de andra sidorna på hemsidan, främst försöka få till dropdownen för de andra sidorna för att den är problematisk._
 
 _**UPDATE!
-Contact.html är nu 99.98% klar. Det som behövs göra i denna filen är en sista bild för den ena kontakten samt att implementera dropdownens content som är en av de största problemen på hemsidan just nu. Det som jag nu istället kmr fokusera på är att komplettera de andra sidorna så att jag kan hantera problemen som är större och som kräver mer tid efter detta.**_ 
+Contact.html är nu 99.98% klar. Det som behövs göra i denna filen är en sista bild för den ena kontakten samt att implementera dropdownens content som är en av de största problemen på hemsidan just nu. Det som jag nu istället kommer fokusera på är att komplettera de andra sidorna så att jag kan hantera problemen som är större och som kräver mer tid efter detta.**_ 
 
 # **2018-01-26**
 **Idag har jag gjort följande:**
