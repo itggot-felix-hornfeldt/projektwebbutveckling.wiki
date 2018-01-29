@@ -1,7 +1,10 @@
+# **2018-01-29**
+_Arbetet idag har varit mycket effektivt och det största problemet har lösts. Dropdownen som skulle fungera för dottersidorna till index har varit mitt största problem sedan starten. Jag har prövat mig fram många gånger med olika sätt att för att kunna få dropdownen att fungera, alla utan lyckat resultat. Men idag släppte äpplet från trädet. Jag kom på att jag kunde göra dropdownen för dessa dottersidor som en egen container utan för containern med elementet som header och footer. Detta gjorde att jag genom javascript kunde ge siteContainer, alltså allt som inte var dropdown content, en display none och ge dropdown diven display grid (hade display none innan). Det jag lärde mig ur detta är att man kan komma långt med de simpla lösningarna, allt behöver inte vara så komplicerat. Så nu fungerar detta och det som jag behöver göra nu är egentligen att  fortsätta med dottercellerna. Jag känner att jag har två stora problem kvar och dessa ska jag ta hand om när jag är klar med alla dotter celler förutom book.html. Dessa två problem är 1. book.htmls funktioner för displayer 2. inloggningsforumet i dropdownen. Nästa arbetstillfälle ska jag fortsätta med dottersidorna._
+
 # **2018-01-27**
 _Dagens arbete har involverat index.html filen. Index är nu 99.99% klar. Det som återstår är att ta bort lorem text från main elementets nyhets boxar och implementera den riktiga texten istället. Jag ska nu fortsätta jobba på de andra sidorna på hemsidan, främst försöka få till dropdownen för de andra sidorna för att den är problematisk._
 
-_**UPDATE!
+> _**UPDATE!
 Contact.html är nu 99.98% klar. Det som behövs göra i denna filen är en sista bild för den ena kontakten samt att implementera dropdownens content som är en av de största problemen på hemsidan just nu. Det som jag nu istället kommer fokusera på är att komplettera de andra sidorna så att jag kan hantera problemen som är större och som kräver mer tid efter detta.**_ 
 
 # **2018-01-26**
