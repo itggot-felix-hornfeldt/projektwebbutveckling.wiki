@@ -1,3 +1,14 @@
+# **2018-02-02**
+### Vad har jag gjort idag?
+* Idag har jag uppdaterat css filen och de flesta html filerna då jag har fått en ny stilmall av min "kontakt".
+* Jag har också försökt med att implementera ett scroll javascript men detta funkade ej så scriptet skrotades.
+
+### Vad har jag lärt mig idag/vad var svårt?
+* Att javascript är irriterrande 
+
+### Vad ska jag göra nästa gång?
+* Nästa gång ska jag fortsätta med resten av filerna samt att jag ska uppdatera alla headshots på personalen i contact.html filen.
+
 # **2018-01-29**
 _Arbetet idag har varit mycket effektivt och det största problemet har lösts. Dropdownen som skulle fungera för dottersidorna till index har varit mitt största problem sedan starten. Jag har prövat mig fram många gånger med olika sätt att för att kunna få dropdownen att fungera, alla utan lyckat resultat. Men idag släppte äpplet från trädet. Jag kom på att jag kunde göra dropdownen för dessa dottersidor som en egen container utan för containern med elementet som header och footer. Detta gjorde att jag genom javascript kunde ge siteContainer, alltså allt som inte var dropdown content, en display none och ge dropdown diven display grid (hade display none innan). Det jag lärde mig ur detta är att man kan komma långt med de simpla lösningarna, allt behöver inte vara så komplicerat. Så nu fungerar detta och det som jag behöver göra nu är egentligen att  fortsätta med dottercellerna. Jag känner att jag har två stora problem kvar och dessa ska jag ta hand om när jag är klar med alla dotter celler förutom book.html. Dessa två problem är 1. book.htmls funktioner för displayer 2. inloggningsforumet i dropdownen. Nästa arbetstillfälle ska jag fortsätta med dottersidorna._
 
