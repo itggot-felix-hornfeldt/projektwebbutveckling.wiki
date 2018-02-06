@@ -1,3 +1,16 @@
+# **2018-02-06**
+### Vad har jag gjort idag?
+* Jag har gjort klart book.html filen, filen är implementerad med javascript i form av book.js och css.
+* Jag har skrivit klart book.js scriptet.
+
+### Vad har jag lärt mig idag/vad var svårt?
+* Jag lärde mig .innerHTML för javascript. Denna syntaxen sätter ett value på en paragraf (p) till exempel.
+* Jag lärde mig även .push, .push lägger till ett value till en array.
+* Det sista jag lärde mig var location.reload() som laddar om sidan när den blir kallad.
+
+### Vad ska jag göra nästa gång?
+* Nästa gång ska jag försöka göra klart de sista dottersidorna.
+
 # **2018-02-02**
 ### Vad har jag gjort idag?
 * Idag har jag uppdaterat css filen och de flesta html filerna då jag har fått en ny stilmall av min "kontakt".
