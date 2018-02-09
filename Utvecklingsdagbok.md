@@ -1,3 +1,13 @@
+# **2018-02-09**
+### Vad har jag gjort idag?
+* Idag har jag gjort klart open.html filen som visar öppettider och kontakt information för rehab center.
+
+### Vad har jag lärt mig idag?
+* Idag har jag inte lärt mig någonting.
+
+### Vad ska jag göra nästa gång?
+* Jag ska göra klart about.html och efter detta så är jag helt klar med hemsidan.
+
 # **2018-02-06**
 ### Vad har jag gjort idag?
 * Jag har gjort klart book.html filen, filen är implementerad med javascript i form av book.js och css.
