@@ -1,3 +1,6 @@
+# ""2018-03-16""
+* Idag har jag fortsatt jobba med hemsidan, jag har fått nya uppgifter och detta gör att mycket måste ändras. Tack vare detta har jag inte gjort några ändringar på filerna. Jag har inte lärt mig någonting nytt idag. Nästa gång ska jag fortsätta med de nya uppgifterna jag har blivit given.
+
 # **2018-02-09**
 ### Vad har jag gjort idag?
 * Idag har jag gjort klart open.html filen som visar öppettider och kontakt information för rehab center.
