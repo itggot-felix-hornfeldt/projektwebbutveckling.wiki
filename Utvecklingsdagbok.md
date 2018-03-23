@@ -1,3 +1,6 @@
+# **2018-03-23**
+* Idag har jag anpassat hemsidan för desktop. Jag har också skrivit anpassat filerna så att dessa fungerar med stasis och ändrat alla html-filers namn till .html.erb så att stasis fungerar. Jag har även skapat en footer.html.erb fil som innehåller alla kod för en footer och i denna fil har jag skrivit ett script som generar dagens år så att detta inte behöver göras manuellt.
+
 # **2018-03-16**
 * Idag har jag fortsatt jobba med hemsidan, jag har fått nya uppgifter och detta gör att mycket måste ändras. Tack vare detta har jag inte gjort några ändringar på filerna. Jag har inte lärt mig någonting nytt idag. Nästa gång ska jag fortsätta med de nya uppgifterna jag har blivit given.
 
